@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sippa: Specialty Coffee in Dubai (demo)</title>
+<meta name="description" content="A fictional specialty coffee bar with single-origin brews and fresh bakes. Demo concept by Mohamed Abdelaadim.">
+<meta name="theme-color" content="#1f2fd6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ff5533'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fff3dc'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main" data-ar="انتقل إلى المحتوى">Skip to content</a>
+<header>
+  <a class="logo" href="#top" translate="no">
+    <svg viewBox="0 0 34 34" width="30" height="30" aria-hidden="true"><path d="M5 11h20v9a10 10 0 0 1-20 0z" fill="#ff5533" stroke="currentColor" stroke-width="2.5"/><path d="M25 14h2a4 4 0 0 1 0 9h-3M11 3v4M18 3v4" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+    <span data-ar="سِبّا">sippa</span>
+  </a>
+  <button class="burger" data-menu aria-expanded="false" aria-label="Menu" data-ar-label="القائمة"><span></span><span></span></button>
+  <nav aria-label="Main">
+    <a href="#menu" data-ar="المنيو">Menu</a>
+    <a href="#beans" data-ar="حبوبنا">Beans</a>
+    <a href="#visit" data-ar="زورنا">Visit</a>
+    <a class="btn small" href="#book" data-ar="احجز طاولة">Book a table</a>
+  </nav>
+  <button class="lang" data-lang-toggle lang="ar" data-ar="EN">عربي</button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <p class="sticker" data-ar="محمّصة<br>هذا الأسبوع">Roasted<br>this week</p>
+  <h1 data-ar="قهوة حلوة.<br>صباح صاخب.">Good coffee.<br><em>Loud mornings.</em></h1>
+  <p data-ar="قهوة مختصة، مخبوزات من الفرن، وموسيقى أعلى قليلًا من اللازم. في السركال، دبي.">Specialty coffee, bakes straight from the oven, and music a little louder than necessary. Alserkal, Dubai.</p>
+  <div class="actions">
+    <a class="btn lime shatter" href="#menu" data-ar="شوف المنيو">See the menu</a>
+    <a class="btn shatter" href="#visit" data-ar="وين مكاننا">Find us</a>
+  </div>
+  <p class="hint" data-ar="حرّك المؤشر أو المس الشاشة">Move your cursor, or tap</p>
+</section>
+
+<div class="ticker">
+  <div aria-hidden="true"><span data-ar="إسبريسو ✳ كولد برو ✳ ماتشا ✳ كرواسون ✳ في٦٠ ✳&nbsp;">espresso ✳ cold brew ✳ matcha ✳ croissants ✳ V60 ✳&nbsp;</span><span data-ar="إسبريسو ✳ كولد برو ✳ ماتشا ✳ كرواسون ✳ في٦٠ ✳&nbsp;">espresso ✳ cold brew ✳ matcha ✳ croissants ✳ V60 ✳&nbsp;</span></div>
+  <button aria-pressed="false" aria-label="Pause moving text" data-ar-label="إيقاف النص المتحرك">❚❚</button>
+</div>
+
+<section class="menu" id="menu">
+  <h2 data-reveal data-ar="شو تشرب؟">What are you having?</h2>
+  <article class="card cobalt">
+    <img src="/img/pour-s.webp" alt="Milk poured into a latte" data-ar-alt="حليب يُسكب فوق لاتيه" width="760" height="425" loading="lazy">
+    <div><h3 data-ar="ساخن">Hot</h3><ul>
+      <li><span data-ar="إسبريسو">Espresso</span><b data-ar="١٦ درهم">AED 16</b></li>
+      <li><span data-ar="فلات وايت">Flat white</span><b data-ar="٢٤ درهم">AED 24</b></li>
+      <li><span data-ar="لاتيه بالهيل والتمر">Cardamom date latte</span><b data-ar="٢٨ درهم">AED 28</b></li>
+      <li><span data-ar="قهوة مقطّرة في٦٠">V60 pour-over</span><b data-ar="٣٢ درهم">AED 32</b></li></ul></div>
+  </article>
+  <article class="card tomato">
+    <img src="/img/iced-s.webp" alt="Iced coffee with milk swirling in a tall glass" data-ar-alt="قهوة مثلجة مع حليب في كأس طويل" width="760" height="507" loading="lazy">
+    <div><h3 data-ar="بارد">Cold</h3><ul>
+      <li><span data-ar="كولد برو ١٨ ساعة">18-hour cold brew</span><b data-ar="٢٦ درهم">AED 26</b></li>
+      <li><span data-ar="لاتيه إسباني مثلج">Iced Spanish latte</span><b data-ar="٢٩ درهم">AED 29</b></li>
+      <li><span data-ar="ماتشا بالفراولة">Strawberry matcha</span><b data-ar="٣٢ درهم">AED 32</b></li>
+      <li><span data-ar="تونيك إسبريسو">Espresso tonic</span><b data-ar="٢٨ درهم">AED 28</b></li></ul></div>
+  </article>
+  <article class="card limed">
+    <img src="/img/croissant-s.webp" alt="Croissants dusted with sugar" data-ar-alt="كرواسون مرشوش بالسكر" width="760" height="608" loading="lazy">
+    <div><h3 data-ar="من الفرن">Baked</h3><ul>
+      <li><span data-ar="كرواسون بالزبدة">Butter croissant</span><b data-ar="١٨ درهم">AED 18</b></li>
+      <li><span data-ar="كوكيز بالطحينة">Tahini cookie</span><b data-ar="١٤ درهم">AED 14</b></li>
+      <li><span data-ar="سان سيباستيان">San Sebastian slice</span><b data-ar="٣٤ درهم">AED 34</b></li>
+      <li><span data-ar="ساندويتش حلومي">Halloumi toastie</span><b data-ar="٣٦ درهم">AED 36</b></li></ul></div>
+  </article>
+</section>
+
+<section class="beans" id="beans">
+  <figure data-reveal><img src="/img/filter.webp" alt="Water poured from a kettle over a filter brewer" data-ar-alt="ماء يُصب من إبريق على أداة التقطير" width="1600" height="1067" loading="lazy"></figure>
+  <div>
+    <h2 data-reveal data-ar="من المزرعة للكوب، بدون فلسفة">Farm to cup, without the lecture</h2>
+    <p data-reveal data-ar="نشتري محاصيل صغيرة ونحمّصها كل اثنين. اسأل الباريستا عن الأصل، أو لا تسأل. القهوة طيبة في الحالتين.">We buy small lots and roast every Monday. Ask the barista where it is from, or don’t. It tastes good either way.</p>
+    <ul class="origins" data-reveal>
+      <li><b data-ar="إثيوبيا">Ethiopia</b><span data-ar="ياسمين، خوخ">jasmine, peach</span></li>
+      <li><b data-ar="كولومبيا">Colombia</b><span data-ar="كاكاو، برتقال">cacao, orange</span></li>
+      <li><b data-ar="اليمن">Yemen</b><span data-ar="تمر، بهارات">date, spice</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="wall">
+  <h2 data-reveal data-ar="#صباح_سِبّا">#sippamornings</h2>
+  <div class="strip" tabindex="0" role="region" aria-label="Photo gallery" data-ar-label="معرض الصور">
+    <figure><img src="/img/cheers-s.webp" alt="Three cups raised together" data-ar-alt="ثلاثة أكواب مرفوعة معًا" width="760" height="507" loading="lazy"><figcaption data-ar="نخب الأحد">Sunday cheers</figcaption></figure>
+    <figure><img src="/img/room-s.webp" alt="Café room with plants and mixed chairs" data-ar-alt="صالة المقهى بالنباتات والكراسي المنوعة" width="760" height="521" loading="lazy"><figcaption data-ar="ركنك">Your corner</figcaption></figure>
+    <figure><img src="/img/sun-s.webp" alt="Small glass of coffee in morning sun" data-ar-alt="كوب قهوة صغير في شمس الصباح" width="760" height="950" loading="lazy"><figcaption data-ar="٨:١٥ ص">8:15 am</figcaption></figure>
+    <figure><img src="/img/bar-s.webp" alt="Busy coffee bar with menu boards" data-ar-alt="بار قهوة مزدحم مع لوحات المنيو" width="760" height="507" loading="lazy"><figcaption data-ar="ساعة الزحمة">Rush hour</figcaption></figure>
+    <figure><img src="/img/cups-s.webp" alt="Cups of latte art among plants" data-ar-alt="أكواب برسمة الحليب بين النباتات" width="760" height="1140" loading="lazy"><figcaption data-ar="ثلاثة، ونص">Three and counting</figcaption></figure>
+  </div>
+</section>
+
+<section class="chat">
+  <h2 data-reveal data-ar="يقولون عنّا">The group chat says</h2>
+  <p class="sample" data-ar="آراء تجريبية للعرض فقط">Sample testimonials, for demonstration</p>
+  <p class="bubble" data-reveal data-ar="اللاتيه بالتمر؟ خلاص، ما أقدر أرجع.<cite>عميلة تجريبية</cite>">the date latte?? i can’t go back<cite>Sample customer</cite></p>
+  <p class="bubble me" data-reveal data-ar="اشتغلت ٤ ساعات وما أحد طلّعني. أفضل مكتب.<cite>عميل تجريبي</cite>">worked 4 hours, nobody rushed me. best office<cite>Sample customer</cite></p>
+  <p class="bubble" data-reveal data-ar="الكرواسون يخلص قبل ١١. تعلّمت بالطريقة الصعبة.<cite>عميل تجريبي</cite>">croissants are gone by 11. learned that the hard way<cite>Sample customer</cite></p>
+</section>
+
+<section class="visit" id="visit">
+  <div>
+    <h2 data-reveal data-ar="مرّ علينا">Come by</h2>
+    <p data-ar="السركال أفينيو، القوز، دبي">Alserkal Avenue, Al Quoz, Dubai</p>
+    <dl>
+      <div><dt data-ar="الأحد إلى الخميس">Sunday to Thursday</dt><dd dir="ltr">07:00 – 22:00</dd></div>
+      <div><dt data-ar="الجمعة والسبت">Friday and Saturday</dt><dd dir="ltr">08:00 – 00:00</dd></div>
+    </dl>
+  </div>
+  <form data-demo id="book">
+    <h3 data-ar="احجز طاولة أو فعالية">Book a table or an event</h3>
+    <label><span data-ar="الاسم">Name</span><input name="name" autocomplete="name" required></label>
+    <label><span data-ar="البريد الإلكتروني">Email</span><input type="email" name="email" autocomplete="email" spellcheck="false" placeholder="you@example.com" required></label>
+    <label><span data-ar="التاريخ">Date</span><input type="date" name="date" required></label>
+    <label><span data-ar="كم شخص">People</span><input type="number" name="people" min="1" max="30" value="2" inputmode="numeric" required></label>
+    <button class="btn lime wide" data-ar="أرسل">Send it</button>
+    <p class="wide" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p class="giant" translate="no" data-ar="سِبّا">sippa</p>
+  <p class="demo-note">Demo concept, designed &amp; developed by <a href="https://github.com/mohamedabdelaadim" rel="noopener" target="_blank">Mohamed Abdelaadim</a></p>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
